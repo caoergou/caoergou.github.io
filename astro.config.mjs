@@ -46,6 +46,7 @@ export default defineConfig({
     mdx(),
     sitemap({
       // MermZen 有独立 sitemap，由 robots.txt 单独声明，此处只生成主站页面
+      customSitemaps: ['https://eric.run.place/tollarch/sitemap.xml'],
       changefreq: 'weekly',
       priority: 0.7,
       serialize: (item) => {
