@@ -34,19 +34,19 @@ const homeLastMod = latestContentDate ? new Date(latestContentDate).toISOString(
 
 // 首页中英双语 hreflang 互链
 const homeLinks = [
-  { lang: 'zh-CN', url: 'https://eric.run.place/' },
-  { lang: 'en', url: 'https://eric.run.place/en/' },
+  { lang: 'zh-CN', url: 'https://itseric.dev/' },
+  { lang: 'en', url: 'https://itseric.dev/en/' },
 ];
 
 export default defineConfig({
-  site: 'https://eric.run.place',
+  site: 'https://itseric.dev',
   base: '/',
   integrations: [
     react(),
     mdx(),
     sitemap({
       // MermZen 有独立 sitemap，由 robots.txt 单独声明，此处只生成主站页面
-      customSitemaps: ['https://eric.run.place/tollarch/sitemap.xml'],
+      customSitemaps: ['https://itseric.dev/tollarch/sitemap.xml'],
       changefreq: 'weekly',
       priority: 0.7,
       serialize: (item) => {
@@ -80,8 +80,8 @@ export default defineConfig({
             priority: lang === 'zh' ? 0.8 : 0.6,
             lastmod,
             links: [
-              { lang: 'zh-CN', url: `https://eric.run.place/blog/zh/${slug}/` },
-              { lang: 'en', url: `https://eric.run.place/blog/en/${slug}/` },
+              { lang: 'zh-CN', url: `https://itseric.dev/blog/zh/${slug}/` },
+              { lang: 'en', url: `https://itseric.dev/blog/en/${slug}/` },
             ],
           };
         }

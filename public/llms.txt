@@ -7,7 +7,7 @@ This file provides metadata about the structure and content of this website to h
 - **Name**: Eric Cao's Personal Website
 - **Purpose**: Personal portfolio and technical blog
 - **Author**: Eric Cao (caoergou)
-- **Domain**: https://eric.run.place
+- **Domain**: https://itseric.dev
 - **Languages**: Simplified Chinese (primary, at `/`), English (at `/en/`)
 - **Category**: Personal Portfolio / Technology Blog
 
@@ -32,16 +32,16 @@ This file provides metadata about the structure and content of this website to h
 3. **MermZen** (~13 stars)
    - Minimalist Mermaid diagram editor, no login required, real-time preview, PNG/SVG export
    - GitHub: https://github.com/caoergou/MermZen
-   - Demo: https://eric.run.place/MermZen/
+   - Demo: https://itseric.dev/MermZen/
 
 4. **Tollarch**
    - Self-hosted AI gateway for teams, Apache-2.0. One Go binary with SQLite or PostgreSQL and built-in OIDC sign-in.
    - People and service accounts use separate keys against a shared budget. The gateway reserves spend before dispatch and returns X-Tollarch-Request-Id for reconciliation.
-   - Website: https://eric.run.place/tollarch/
+   - Website: https://itseric.dev/tollarch/
    - Project: https://github.com/caoergou/tollarch
    - Go Package: https://pkg.go.dev/github.com/caoergou/tollarch
-   - Guides: https://eric.run.place/tollarch/llms.txt
-   - 简体中文: https://eric.run.place/tollarch/zh/llms.txt
+   - Guides: https://itseric.dev/tollarch/llms.txt
+   - 简体中文: https://itseric.dev/tollarch/zh/llms.txt
 
 ## Site Structure
 

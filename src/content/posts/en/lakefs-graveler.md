@@ -70,7 +70,7 @@ To explain that design clearly, it helps to borrow an example from a system you'
 
 ## Part 3: The Core Idea: Hash as Identity
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxdkD0LwjAURf9KeFPFdsjH1MHJoUsXyWYcYhtMSUkkBi2I_92YQiJ92z2HC5f3hie0pIYBWrh5edeIH4VF8U7OhbOAXnkzq5RQ9fJTCMqiyQaHrrMbDNJKjsrvBFzWWodJbHXyoSu-4D1fyJ-jrDgaHSuO46hiowCSACmAJkALYAmwDNLIpjn8RmwJZXlfAhxvMskb10w3mUENIX5plN7A5wu8v1Oo" title="Blockchain Merkle Tree: O(log N) Verification" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxdkD0LwjAURf9KeFPFdsjH1MHJoUsXyWYcYhtMSUkkBi2I_92YQiJ92z2HC5f3hie0pIYBWrh5edeIH4VF8U7OhbOAXnkzq5RQ9fJTCMqiyQaHrrMbDNJKjsrvBFzWWodJbHXyoSu-4D1fyJ-jrDgaHSuO46hiowCSACmAJkALYAmwDNLIpjn8RmwJZXlfAhxvMskb10w3mUENIX5plN7A5wu8v1Oo" title="Blockchain Merkle Tree: O(log N) Verification" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 That system is the blockchain. One manages money, the other manages files — so why do they share the same mathematics? Because the underlying problem they solve is identical: **in an environment where no one is fully trusted, how do you let anyone independently verify that a piece of data hasn't been tampered with?** The blockchain's answer is content-addressing.
 
@@ -126,7 +126,7 @@ fileID        = h( valueRecordID_1 || valueRecordID_2 || ... || valueRecordID_N 
 
 ## 5. The Two-Level Merkle Tree: Flat by Design, Efficient by Nature
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxV0U1OwzAQBeCrjGYFUqvSdFdBpSbZZmOhbAhCQzJqItMkckwlgqg4DVdgz1E4CYMtEuyVn95nyz-veMJttMASt3gw1NdwmxYtyMjUXYEZWwJF7YHhomsZyu54bCzcQGMHqGmoLwu8917txTv6sL9-NKsdEX2_f8AZmFkmM4wnGDvoe4Fa6wAmE0wc9L3Avu8DmE4wddD3Asdx_A_ztcCcnp5ZcdmZyu_KL_D1CU3FrW2sm59-ybwqClfNxUYK2f8cXWkwrhtW7hwTyRQslzt5nDDGYUzCmP7d38V8HcYojBtcoJXfq8hofPsBocKSug" title="Graveler Two-Level Merkle Tree" loading="lazy" style="width:100%;height:480px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxV0U1OwzAQBeCrjGYFUqvSdFdBpSbZZmOhbAhCQzJqItMkckwlgqg4DVdgz1E4CYMtEuyVn95nyz-veMJttMASt3gw1NdwmxYtyMjUXYEZWwJF7YHhomsZyu54bCzcQGMHqGmoLwu8917txTv6sL9-NKsdEX2_f8AZmFkmM4wnGDvoe4Fa6wAmE0wc9L3Avu8DmE4wddD3Asdx_A_ztcCcnp5ZcdmZyu_KL_D1CU3FrW2sm59-ybwqClfNxUYK2f8cXWkwrhtW7hwTyRQslzt5nDDGYUzCmP7d38V8HcYojBtcoJXfq8hofPsBocKSug" title="Graveler Two-Level Merkle Tree" loading="lazy" style="width:100%;height:480px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 A single Range file is typically kept between 1–10 MiB and stores all the ValueRecords within a **contiguous key space** — that is, a continuous segment carved out of all file paths sorted alphabetically (for example, paths starting with `a` through paths starting with `e`).
 
@@ -166,7 +166,7 @@ Keep this mechanism in mind — it is the very foundation of the "miracle" descr
 
 ## 6. The Write Amplification Miracle: 99% Reuse, and the Moment Graveler Parts Ways with Blockchain
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJUwAC3yCn6BilD_OnbFHwTS1JVAhKzEtPfdSwSUEjL7VcM0Yp1srKqqgcojbIGa4WrCzeGYdC3yBHoEKEeQoayfm5uZklCo4ghVDDQEoezdz9fkc_1DRHhJwTupwTQs4ZKAe1XkEjPydFR6EotSAnMTk1BclwF3QDXOByQMcp6OraAR2AxndC4zuj8REhhqbfCU0_lO-MLgA1IDknsbjYJTVNoahcIS0zJ8dKOdnA2NIoSae4pCg_O9VKOdXcJNk4WSc5Pye_yEo5LS3NWklHqQQYdSmJRdlKtQAxSY0o" title="99% Reuse: A Single Commit Rewrites Only 2 Files" loading="lazy" style="width:100%;height:460px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJUwAC3yCn6BilD_OnbFHwTS1JVAhKzEtPfdSwSUEjL7VcM0Yp1srKqqgcojbIGa4WrCzeGYdC3yBHoEKEeQoayfm5uZklCo4ghVDDQEoezdz9fkc_1DRHhJwTupwTQs4ZKAe1XkEjPydFR6EotSAnMTk1BclwF3QDXOByQMcp6OraAR2AxndC4zuj8REhhqbfCU0_lO-MLgA1IDknsbjYJTVNoahcIS0zJ8dKOdnA2NIoSae4pCg_O9VKOdXcJNk4WSc5Pye_yEo5LS3NWklHqQQYdSmJRdlKtQAxSY0o" title="99% Reuse: A Single Commit Rewrites Only 2 Files" loading="lazy" style="width:100%;height:460px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 Now let's put all the pieces together and walk through a real commit.
 
@@ -217,7 +217,7 @@ Merge works the same way (lakeFS implements it internally as a three-way diff: i
 
 Remember the contradiction planted in Section III? The power of content addressing rests on "immutability," yet the very nature of version control is "constant change." How does Graveler have both at once?
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxdkbFOwzAQhl_ldAMCqVEl2Craoa1UVW0oJFCGmsGJncSQ2JXtIlWUjSdA7DwGO0_EI3BJpuTG__zf_d_5DV9xdDnAFEeYW74vYB0xDVTukLRC-HC_Y_j3_fUB4cHzpJTwaGwp4PcHIpk5OIPY81zpnOFT661rGpFrarlOC9gbpb20MARHL6WAtOA6l65jWG135wxXW5pmrLxO7HBya5zPrYzv1mSdHzWvzHzadFJT7bmVAdcicNIzvOishiCY0MBWklr0kJZh2CJ9wrKq-lAzU1XKeyk68cKaJ5SeQ1Rn7_SimwU1Gx0yVfbANnENtkmeZeobODpBAxFfEdZiFnfTh216mtlZ0IibuIdEqOPx5MQwbUKPwJlSCZUpOjLd3EChHG08MjzRYBygp48W3L7g-z9765qu" title="Immutable / Mutable Two-Track Architecture" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxdkbFOwzAQhl_ldAMCqVEl2Craoa1UVW0oJFCGmsGJncSQ2JXtIlWUjSdA7DwGO0_EI3BJpuTG__zf_d_5DV9xdDnAFEeYW74vYB0xDVTukLRC-HC_Y_j3_fUB4cHzpJTwaGwp4PcHIpk5OIPY81zpnOFT661rGpFrarlOC9gbpb20MARHL6WAtOA6l65jWG135wxXW5pmrLxO7HBya5zPrYzv1mSdHzWvzHzadFJT7bmVAdcicNIzvOishiCY0MBWklr0kJZh2CJ9wrKq-lAzU1XKeyk68cKaJ5SeQ1Rn7_SimwU1Gx0yVfbANnENtkmeZeobODpBAxFfEdZiFnfTh216mtlZ0IibuIdEqOPx5MQwbUKPwJlSCZUpOjLd3EChHG08MjzRYBygp48W3L7g-z9765qu" title="Immutable / Mutable Two-Track Architecture" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 The answer is to split data **into two worlds based on mutability**, each using the storage best suited for it:
 

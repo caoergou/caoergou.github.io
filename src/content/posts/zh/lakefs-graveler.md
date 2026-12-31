@@ -64,7 +64,7 @@ Git 管理目录靠的是 **Tree Object**：每个目录对应一个 tree，里�
 
 ## 三、核心思想：哈希即身份
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUAjKzy-JjlHyTS3KzkkF897v6XjaNvPF_tlPe3Y9nTv96ZIt7_d0xijFQtR7GBpFxyh5JBZnaIRUGGqHVBhpIuSMTRByxtohFSYIuRDD6BilkApDhIARWMAIIWAMFjBGCJiABUzgAiDXKejq2oEcgS5ibAJ3H1ggxBCNbwR3I4RvjMY3UdJRKlGyUkpJLMpWqgUARXFYyg" title="区块链 Merkle Tree：O(log N) 验证" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUAjKzy-JjlHyTS3KzkkF897v6XjaNvPF_tlPe3Y9nTv96ZIt7_d0xijFQtR7GBpFxyh5JBZnaIRUGGqHVBhpIuSMTRByxtohFSYIuRDD6BilkApDhIARWMAIIWAMFjBGCJiABUzgAiDXKejq2oEcgS5ibAJ3H1ggxBCNbwR3I4RvjMY3UdJRKlGyUkpJLMpWqgUARXFYyg" title="区块链 Merkle Tree：O(log N) 验证" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 那个系统是区块链。一个管钱、一个管文件，凭什么算同一套数学？因为它们要解决的底层问题完全一样：**在一个没人完全可信的环境里，怎么让任何人都能独立验证「这份数据没被动过手脚」。** 区块链给出的答案，叫内容寻址（content-addressing）。
 
@@ -120,7 +120,7 @@ fileID        = h( valueRecordID_1 || valueRecordID_2 || ... || valueRecordID_N 
 
 ## 五、两层 Merkle 树：扁平，所以高效
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxVzz9Lw0AYBvCv8vLOLaXpFrSQP2uWQ7LkRM7kqCE2DSEWjBgCClZwcxMcXDI4uBpKJz9KSOzYryDeYeJt9_D8nuPuBteoayP0UcdFypILOLFpDADgEI-iwzMGhMULftht2rps63fwV8tlmMExdB93-5f77nnT1U-H3SPFU7kkhkdRjM6Mo_N0MmeMNWUFBXDOm7IaoNlDU0DZQwFRFCnQ6qEloOyhgCRJFGj30BZQ9lBAnuf_oTv1KLrs8ooT7q_SQN7Kr-HrE8KAx1mYifP6lwwrTV0Nxcyj2JTVfluBBm398P36NhHv6IlDYDyeAzHUaKrRUqP9938R3akaNTXOcIQZ6hiwNMLbH5gCoaM" title="Graveler 两层 Merkle 树" loading="lazy" style="width:100%;height:480px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxVzz9Lw0AYBvCv8vLOLaXpFrSQP2uWQ7LkRM7kqCE2DSEWjBgCClZwcxMcXDI4uBpKJz9KSOzYryDeYeJt9_D8nuPuBteoayP0UcdFypILOLFpDADgEI-iwzMGhMULftht2rps63fwV8tlmMExdB93-5f77nnT1U-H3SPFU7kkhkdRjM6Mo_N0MmeMNWUFBXDOm7IaoNlDU0DZQwFRFCnQ6qEloOyhgCRJFGj30BZQ9lBAnuf_oTv1KLrs8ooT7q_SQN7Kr-HrE8KAx1mYifP6lwwrTV0Nxcyj2JTVfluBBm398P36NhHv6IlDYDyeAzHUaKrRUqP9938R3akaNTXOcIQZ6hiwNMLbH5gCoaM" title="Graveler 两层 Merkle 树" loading="lazy" style="width:100%;height:480px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 单个 Range 文件一般控制在 1–10 MiB，存的是一段**连续键空间**里的所有 ValueRecord——所谓键空间，就是把所有文件路径按字母顺序排好后，切出来的一段连续区间（比如从 `a` 开头的路径到 `e` 开头的路径）。
 
@@ -160,7 +160,7 @@ lakeFS 的解法是 **基于 key 哈希的断点（hash-based breaks）**：要�
 
 ## 六、写入放大的奇迹：99% 复用，以及和区块链分道扬镳的那一刻
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUPANcoqOUfowf8oWBd_UkkSFoMS89NRHDZve7-l4Nm3D09273u_pjFGKtbKyKiqH6AhyhusAK453xqvcN8gxOkYJYfb7PR3J-bm5mSUKjhC1UFNBqh7N3P1-Rz_UWEeEnBO6nBNCzjk6Rgnqjvd7Ol4sWv1s9v5nvYuez2p5Nn35884OFEtc0A1ygcv5Bjkq6OraKQQ5ovGd0PjOaHxEQKLpd0LTD-U7owtADUjOSSwudklNUygqV0jLzMmxUk42MLY0StIpLinKz061Uk41N0k2TtZJzs_JL7JSTktLs1bSUSpRslJKSSzKVqoFAI-hq1g" title="99% 复用：一次提交只重写 2 个文件" loading="lazy" style="width:100%;height:460px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUPANcoqOUfowf8oWBd_UkkSFoMS89NRHDZve7-l4Nm3D09273u_pjFGKtbKyKiqH6AhyhusAK453xqvcN8gxOkYJYfb7PR3J-bm5mSUKjhC1UFNBqh7N3P1-Rz_UWEeEnBO6nBNCzjk6Rgnqjvd7Ol4sWv1s9v5nvYuez2p5Nn35884OFEtc0A1ygcv5Bjkq6OraKQQ5ovGd0PjOaHxEQKLpd0LTD-U7owtADUjOSSwudklNUygqV0jLzMmxUk42MLY0StIpLinKz061Uk41N0k2TtZJzs_JL7JSTktLs1bSUSpRslJKSSzKVqoFAI-hq1g" title="99% 复用：一次提交只重写 2 个文件" loading="lazy" style="width:100%;height:460px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 现在把前面所有零件拼起来，看一次真实的提交。
 
@@ -211,7 +211,7 @@ merge 也一样（lakeFS 内部按三方 diff 实现：拿两个分支和它们�
 
 还记得第三节埋下的矛盾吗？内容寻址的威力建立在「不可变」上，可版本控制的本质是「不停地变」。Graveler 怎么同时要这两样？
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxlj89LwmAYx_-Vh-dUoAh1kxRSQUKntZWXvR2mjhXhFnMFkR2SUA_mRKaIEhEEeTHJQ_5IEPpb9k491Z8QbqfZe_x8n-d5v59bvEb_jgcz6EdJFS7PIM4SGQAgf5V2AHNyzBP8fTYegOoDqrfNcWvRrML3COisuTB65rhmdYq03yZ46uyuX4jlCdJKyTIGVrW8alTAB3lNkMQsmPN3y5i4pmMpfotgLAWcpqjiXlr1BQ-VvCapIncUBx9EbmQhp0RCdhLe58Cc1JdvxZVxT3Db9St4vUGIpRwkytkNmwOGcWwaYI4f_wmNhpZeN6evrnLMWoURNQFYQZZEV8YmojxBm4PVKptfn644ya296GCy_Hih_TYt9mwDbhd8EA1z7vKMU55NRF33bZjkNoxCLAQCwQLBjJLLnWs_sw4tP9HudDnv0lqJ6kOCBWBY9KCGfswK6gXe_QHIxrqx" title="不可变 / 可变 双轨制架构" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxlj89LwmAYx_-Vh-dUoAh1kxRSQUKntZWXvR2mjhXhFnMFkR2SUA_mRKaIEhEEeTHJQ_5IEPpb9k491Z8QbqfZe_x8n-d5v59bvEb_jgcz6EdJFS7PIM4SGQAgf5V2AHNyzBP8fTYegOoDqrfNcWvRrML3COisuTB65rhmdYq03yZ46uyuX4jlCdJKyTIGVrW8alTAB3lNkMQsmPN3y5i4pmMpfotgLAWcpqjiXlr1BQ-VvCapIncUBx9EbmQhp0RCdhLe58Cc1JdvxZVxT3Db9St4vUGIpRwkytkNmwOGcWwaYI4f_wmNhpZeN6evrnLMWoURNQFYQZZEV8YmojxBm4PVKptfn644ya296GCy_Hih_TYt9mwDbhd8EA1z7vKMU55NRF33bZjkNoxCLAQCwQLBjJLLnWs_sw4tP9HudDnv0lqJ6kOCBWBY9KCGfswK6gXe_QHIxrqx" title="不可变 / 可变 双轨制架构" loading="lazy" style="width:100%;height:420px;border:1px solid rgba(148,163,184,0.2);border-radius:8px;" allow="fullscreen"></iframe>
 
 答案是把数据**按可变性分成两个世界**，各用最适合的存储：
 
