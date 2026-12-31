@@ -12,7 +12,7 @@ export function getStaticPaths() {
     ['index', ...guides.map(name => `site-docs/${name}`)].map(page => ({
       params: { page: prefix + page },
       props: {
-        target: `/tollarch/${prefix}${page === 'index' ? '' : page + '.html'}`,
+        target: `https://tollarch.itseric.dev/${prefix}${page === 'index' ? '' : page + '.html'}`,
         lang: prefix ? 'zh-CN' : 'en',
       },
     })),
