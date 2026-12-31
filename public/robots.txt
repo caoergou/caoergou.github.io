@@ -5,6 +5,6 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://itseric.dev/sitemap-index.xml
-Sitemap: https://itseric.dev/MermZen/sitemap.xml
-Sitemap: https://itseric.dev/windows-xp/sitemap.xml
-Sitemap: https://itseric.dev/tollarch/sitemap.xml
+Sitemap: https://mermzen.itseric.dev/sitemap.xml
+Sitemap: https://windows-xp.itseric.dev/sitemap.xml
+Sitemap: https://tollarch.itseric.dev/sitemap.xml

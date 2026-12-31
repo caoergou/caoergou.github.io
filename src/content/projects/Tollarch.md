@@ -1,12 +1,12 @@
 ---
 title: "Tollarch"
 type: "linked"
-url: "https://itseric.dev/tollarch/"
+url: "https://tollarch.itseric.dev/"
 github: "https://github.com/caoergou/tollarch"
-demo_url: "https://itseric.dev/tollarch/#demo"
+demo_url: "https://tollarch.itseric.dev/#demo"
 guides_url:
-  zh: "https://itseric.dev/tollarch/zh/site-docs/shared-budget.html"
-  en: "https://itseric.dev/tollarch/site-docs/shared-budget.html"
+  zh: "https://tollarch.itseric.dev/zh/site-docs/shared-budget.html"
+  en: "https://tollarch.itseric.dev/site-docs/shared-budget.html"
 guides_label:
   zh: "共享预算与核账指南"
   en: "Shared budget guide"

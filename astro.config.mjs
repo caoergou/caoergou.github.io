@@ -45,8 +45,7 @@ export default defineConfig({
     react(),
     mdx(),
     sitemap({
-      // MermZen 有独立 sitemap，由 robots.txt 单独声明，此处只生成主站页面
-      customSitemaps: ['https://itseric.dev/tollarch/sitemap.xml'],
+      // 各项目站在自己的子域名下有独立 sitemap，由 robots.txt 单独声明，此处只生成主站页面
       changefreq: 'weekly',
       priority: 0.7,
       serialize: (item) => {
