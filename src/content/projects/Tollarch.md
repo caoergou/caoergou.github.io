@@ -4,7 +4,12 @@ type: "linked"
 url: "https://eric.run.place/tollarch/"
 github: "https://github.com/caoergou/tollarch"
 demo_url: "https://eric.run.place/tollarch/#demo"
-guides_url: "https://eric.run.place/tollarch/site-docs/shared-budget.html"
+guides_url:
+  zh: "https://eric.run.place/tollarch/zh/site-docs/shared-budget.html"
+  en: "https://eric.run.place/tollarch/site-docs/shared-budget.html"
+guides_label:
+  zh: "共享预算与核账指南"
+  en: "Shared budget guide"
 tags: ["ai-gateway", "self-hosted", "go", "budgets"]
 technologies: ["Go", "SQLite", "PostgreSQL", "React"]
 featured: true
