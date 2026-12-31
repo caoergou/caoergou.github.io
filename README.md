@@ -4,7 +4,7 @@
 
 > A developer who loves tinkering, swimming hard in the sweeping tides of AI.
 
-**Live Site**: [eric.run.place](https://eric.run.place)
+**Live Site**: [itseric.dev](https://itseric.dev)
 
 ## About
 

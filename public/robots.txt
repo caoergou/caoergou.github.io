@@ -1,10 +1,10 @@
-# https://eric.run.place robots.txt
+# https://itseric.dev robots.txt
 
 User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://eric.run.place/sitemap-index.xml
-Sitemap: https://eric.run.place/MermZen/sitemap.xml
-Sitemap: https://eric.run.place/windows-xp/sitemap.xml
-Sitemap: https://eric.run.place/tollarch/sitemap.xml
+Sitemap: https://itseric.dev/sitemap-index.xml
+Sitemap: https://itseric.dev/MermZen/sitemap.xml
+Sitemap: https://itseric.dev/windows-xp/sitemap.xml
+Sitemap: https://itseric.dev/tollarch/sitemap.xml

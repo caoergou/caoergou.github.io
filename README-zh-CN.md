@@ -2,7 +2,7 @@
 
 > 一个喜欢折腾的开发者，在 AI 席卷的浪潮中努力扑腾。
 
-**在线访问**: [eric.run.place](https://eric.run.place)
+**在线访问**: [itseric.dev](https://itseric.dev)
 
 ## 关于
 
