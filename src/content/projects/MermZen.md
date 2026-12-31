@@ -3,8 +3,8 @@ title: "MermZen"
 type: "linked"
 url: "https://github.com/caoergou/mermzen"
 github: "https://github.com/caoergou/mermzen"
-demo_url: "https://itseric.dev/MermZen/"
-guides_url: "https://itseric.dev/MermZen/blog/"
+demo_url: "https://mermzen.itseric.dev/"
+guides_url: "https://mermzen.itseric.dev/blog/"
 stars: 13
 tags: ["mermaid", "diagram", "editor", "typescript"]
 technologies: ["TypeScript", "React", "Mermaid", "Canvas"]

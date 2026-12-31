@@ -40,7 +40,7 @@ Directing AI with natural language seems like the most intuitive approach — sa
 
 Consider a simple example: asking an AI to "tidy up the files on my desktop."
 
-<iframe src="https://itseric.dev/MermZen/embed.html?text=flowchart%20LR%0A%20%20%20%20A%5B%22%F0%9F%97%A3%EF%B8%8F%20Tidy%20up%20desktop%20files%22%5D%20--%3E%20B%7BAI%20type%7D%0A%20%20%20%20B%20--%3E%7CConversational%7C%20C%5B%22Gives%20three%20options%0Ayou%20choose%20and%20execute%22%5D%0A%20%20%20%20B%20--%3E%7CExecutive%7C%20D%5B%22Reorganizes%20directly%0Aaction%20already%20done%22%5D%0A%20%20%20%20C%20--%3E%20E%5B%22%E2%9C%85%20Error%20cost%3A%20near%20zero%22%5D%0A%20%20%20%20D%20--%3E%20F%5B%22%E2%9A%A0%EF%B8%8F%20Error%20cost%3A%20possibly%20irreversible%22%5D&look=classic" style="width:100%;height:360px;border:none;border-radius:8px;"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html?text=flowchart%20LR%0A%20%20%20%20A%5B%22%F0%9F%97%A3%EF%B8%8F%20Tidy%20up%20desktop%20files%22%5D%20--%3E%20B%7BAI%20type%7D%0A%20%20%20%20B%20--%3E%7CConversational%7C%20C%5B%22Gives%20three%20options%0Ayou%20choose%20and%20execute%22%5D%0A%20%20%20%20B%20--%3E%7CExecutive%7C%20D%5B%22Reorganizes%20directly%0Aaction%20already%20done%22%5D%0A%20%20%20%20C%20--%3E%20E%5B%22%E2%9C%85%20Error%20cost%3A%20near%20zero%22%5D%0A%20%20%20%20D%20--%3E%20F%5B%22%E2%9A%A0%EF%B8%8F%20Error%20cost%3A%20possibly%20irreversible%22%5D&look=classic" style="width:100%;height:360px;border:none;border-radius:8px;"></iframe>
 
 This is the fundamental difference between "conversational" and "executive" AI: one outputs *suggestions*, the other outputs *actions*. Actions require much greater controllability — because actions are often irreversible.
 
@@ -71,7 +71,7 @@ I'll use a coordinate system to analyze this—
 
 **The real point of this coordinate system is: who absorbs the ambiguity?**
 
-<iframe src="https://itseric.dev/MermZen/embed.html?text=quadrantChart%0A%20%20%20%20title%20AI%20%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%B0%81%E6%9D%A5%E6%89%BF%E6%8B%85%E6%A8%A1%E7%B3%8A%E6%80%A7%EF%BC%9F%0A%20%20%20%20x-axis%20%E4%BD%8E%E8%87%AA%E4%B8%BB%E6%80%A7%20--%3E%20%E9%AB%98%E8%87%AA%E4%B8%BB%E6%80%A7%0A%20%20%20%20y-axis%20%E4%BD%8E%E8%A1%A8%E8%BE%BE%E6%88%90%E6%9C%AC%20--%3E%20%E9%AB%98%E8%A1%A8%E8%BE%BE%E6%88%90%E6%9C%AC%0A%20%20%20%20%E6%8B%96%E6%8B%BD%E5%BC%8F%E5%B7%A5%E4%BD%9C%E6%B5%81%3A%20%5B0.15%2C%200.2%5D%0A%20%20%20%20IDE%20%E5%86%85%E5%B5%8C%20AI%3A%20%5B0.48%2C%200.48%5D%0A%20%20%20%20AI%20%E6%B5%8F%E8%A7%88%E5%99%A8%3A%20%5B0.65%2C%200.28%5D%0A%20%20%20%20OpenClaw%3A%20%5B0.85%2C%200.82%5D&look=classic" style="width:100%;height:420px;border:none;border-radius:8px;"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html?text=quadrantChart%0A%20%20%20%20title%20AI%20%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%B0%81%E6%9D%A5%E6%89%BF%E6%8B%85%E6%A8%A1%E7%B3%8A%E6%80%A7%EF%BC%9F%0A%20%20%20%20x-axis%20%E4%BD%8E%E8%87%AA%E4%B8%BB%E6%80%A7%20--%3E%20%E9%AB%98%E8%87%AA%E4%B8%BB%E6%80%A7%0A%20%20%20%20y-axis%20%E4%BD%8E%E8%A1%A8%E8%BE%BE%E6%88%90%E6%9C%AC%20--%3E%20%E9%AB%98%E8%A1%A8%E8%BE%BE%E6%88%90%E6%9C%AC%0A%20%20%20%20%E6%8B%96%E6%8B%BD%E5%BC%8F%E5%B7%A5%E4%BD%9C%E6%B5%81%3A%20%5B0.15%2C%200.2%5D%0A%20%20%20%20IDE%20%E5%86%85%E5%B5%8C%20AI%3A%20%5B0.48%2C%200.48%5D%0A%20%20%20%20AI%20%E6%B5%8F%E8%A7%88%E5%99%A8%3A%20%5B0.65%2C%200.28%5D%0A%20%20%20%20OpenClaw%3A%20%5B0.85%2C%200.82%5D&look=classic" style="width:100%;height:420px;border:none;border-radius:8px;"></iframe>
 
 **Drag-and-drop workflows** (bottom-left): humans resolve ambiguity upfront. Expression cost is low but so is autonomy, because the person has pre-structured their intent into a flowchart — they've essentially done part of the "understanding" work on the AI's behalf. Ambiguity is eliminated before execution even begins.
 
@@ -129,7 +129,7 @@ Best for: information retrieval, web browsing, simple automation tasks. Good for
 
 Visual flowchart design → each node defines explicit input/output → AI only executes specified tasks at specified nodes.
 
-<iframe src="https://itseric.dev/MermZen/embed.html?text=flowchart%20LR%0A%20%20%20%20A%5BTrigger%5D%20--%3E%20B%5B%22Node%201%0AGet%20Input%22%5D%0A%20%20%20%20B%20--%3E%20C%5B%22Node%202%0AAI%20Process%22%5D%0A%20%20%20%20C%20--%3E%20D%7BCondition%7D%0A%20%20%20%20D%20--%3E%7CMet%7C%20E%5B%22Node%203a%0ASend%20Alert%22%5D%0A%20%20%20%20D%20--%3E%7CNot%20Met%7C%20F%5B%22Node%203b%0ALog%20Entry%22%5D&look=classic" style="width:100%;height:360px;border:none;border-radius:8px;"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html?text=flowchart%20LR%0A%20%20%20%20A%5BTrigger%5D%20--%3E%20B%5B%22Node%201%0AGet%20Input%22%5D%0A%20%20%20%20B%20--%3E%20C%5B%22Node%202%0AAI%20Process%22%5D%0A%20%20%20%20C%20--%3E%20D%7BCondition%7D%0A%20%20%20%20D%20--%3E%7CMet%7C%20E%5B%22Node%203a%0ASend%20Alert%22%5D%0A%20%20%20%20D%20--%3E%7CNot%20Met%7C%20F%5B%22Node%203b%0ALog%20Entry%22%5D&look=classic" style="width:100%;height:360px;border:none;border-radius:8px;"></iframe>
 
 Strengths: full process visibility (debug and test individual nodes); clear scope (what AI can and can't do is defined in the flow); reusable (design once, run repeatedly).
 
